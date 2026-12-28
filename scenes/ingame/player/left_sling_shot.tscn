@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bx87mk1ddlhj4"]
+[gd_scene format=3 uid="uid://bx87mk1ddlhj4"]
 
 [ext_resource type="Script" uid="uid://d0aiukc6iat6u" path="res://scenes/ingame/player/left_sling_shot.gd" id="1_chx0v"]
 [ext_resource type="Texture2D" uid="uid://cv1vwfw6pj7lb" path="res://textures/left_sling_shot.png" id="2_eckpd"]
@@ -7,10 +7,10 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_chx0v"]
 size = Vector2(2.8284285, 70.71068)
 
-[node name="SingShot" type="Node2D"]
+[node name="SingShot" type="Node2D" unique_id=559706811]
 script = ExtResource("1_chx0v")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1770418597]
 z_index = 1
 offset_left = -27.0
 offset_top = -39.0
@@ -19,25 +19,25 @@ offset_bottom = 477.0
 scale = Vector2(0.1281263, 0.12948538)
 texture = ExtResource("2_eckpd")
 
-[node name="UpperArea2D" type="Area2D" parent="."]
+[node name="UpperArea2D" type="Area2D" parent="." unique_id=1322421342]
 script = ExtResource("3_ubgra")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="UpperArea2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UpperArea2D" unique_id=1032822338]
 position = Vector2(1.0000005, -1.0000001)
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 shape = SubResource("RectangleShape2D_chx0v")
 
-[node name="LowerArea2D" type="Area2D" parent="."]
+[node name="LowerArea2D" type="Area2D" parent="." unique_id=367920750]
 script = ExtResource("3_ubgra")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="LowerArea2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LowerArea2D" unique_id=1256570500]
 position = Vector2(-0.99999875, 1.0000019)
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 shape = SubResource("RectangleShape2D_chx0v")
 
-[node name="ShadowPolygon2D" type="Polygon2D" parent="."]
+[node name="ShadowPolygon2D" type="Polygon2D" parent="." unique_id=1136120546]
 z_index = -1
 color = Color(0, 0, 0, 0.20784314)
 polygon = PackedVector2Array(-23, -27, -27, -23, -27, -19, 28, 34, 32, 29, 27, 23)

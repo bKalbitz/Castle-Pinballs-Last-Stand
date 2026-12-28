@@ -14,21 +14,34 @@ var pressed = false
 var damage = IngameConfig.playerConfig.flipperDamage
 @export var right_side = false
 @export var input_key = "flipper_left"
+@export var initial_deg = 12
+@export var max_rotation = 67
+var internalRotation = 0.0
+var maxRotation = deg_to_rad(max_rotation)
+var rotationChanged = false
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	PlayerUpgradeUtils.connect("upgradeLoaded", Callable(self, "_on_upgradeLoaded"))
-	pass
+	rotation = deg_to_rad(initial_deg)
+	internalRotation = 0.0
+	rotationChanged = false
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_pressed(input_key):
+		rotationChanged = true
 		if right_side:
-			if rotation < deg_to_rad(RIGHT_TOP_RAD):
-				rotate(rotationSpeed * delta * -1)
+			if internalRotation <= maxRotation:
+				var rotDelta:float = rotationSpeed * delta * -1
+				internalRotation += rotDelta
+				rotate(rotDelta)
 		else:
-			if rotation > deg_to_rad(LEFT_TOP_RAD):
-				rotate(rotationSpeed * delta)
+			if internalRotation >= maxRotation * -1:
+				var rotDelta:float = rotationSpeed * delta
+				internalRotation += rotDelta
+				rotate(rotDelta)
 		if not pressed:
 			pressed = true
 			hitEnemies()
@@ -37,11 +50,15 @@ func _process(delta: float) -> void:
 	else:
 		pressed = false
 		if right_side:
-			if rotation > deg_to_rad(RIGHT_BOTTOM_RAD):
-				rotate(rotationSpeed * delta)
+			if rotationChanged && internalRotation >= 0.0:
+				rotationChanged = false
+				internalRotation = 0.0
+				rotation = deg_to_rad(initial_deg)
 		else:
-			if rotation < deg_to_rad(LEFT_BOTTOM_RAD):
-				rotate(rotationSpeed * delta * -1)
+			if rotationChanged && internalRotation <= 0.0:
+				rotationChanged = false
+				internalRotation = 0.0
+				rotation = deg_to_rad(initial_deg)
 
 func hitEnemies() -> void:
 	var areas = $HitArea.get_overlapping_areas()

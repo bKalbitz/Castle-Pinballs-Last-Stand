@@ -1,28 +1,28 @@
-[gd_scene load_steps=3 format=3 uid="uid://de8mguooq5oru"]
+[gd_scene format=3 uid="uid://de8mguooq5oru"]
 
 [ext_resource type="Script" uid="uid://mx54r8lci4wa" path="res://scenes/Menu/option_menu_panel.gd" id="1_kb3rr"]
 [ext_resource type="PackedScene" uid="uid://b1p0vr6tg5xpg" path="res://scenes/Menu/set_key_button.tscn" id="2_4gnv0"]
 
-[node name="OptionMenuPanel" type="Panel"]
+[node name="OptionMenuPanel" type="Panel" unique_id=250919456]
 process_mode = 3
 offset_right = 962.0
 offset_bottom = 543.0
 script = ExtResource("1_kb3rr")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=644806290]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Title" type="Label" parent="VBoxContainer"]
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=860069005]
 layout_mode = 2
 text = "Options"
 
-[node name="TabContainer" type="TabContainer" parent="VBoxContainer"]
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer" unique_id=1380134177]
 layout_mode = 2
 current_tab = 0
 
-[node name="Video" type="VBoxContainer" parent="VBoxContainer/TabContainer"]
+[node name="Video" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=824566830]
 layout_mode = 2
 focus_neighbor_left = NodePath("../Sound")
 focus_neighbor_right = NodePath("../Controls")
@@ -31,10 +31,10 @@ focus_next = NodePath("ResolutionHBoxContainer")
 focus_previous = NodePath("../../HBoxContainer/SaveButton")
 metadata/_tab_index = 0
 
-[node name="ResolutionHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Video"]
+[node name="ResolutionHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Video" unique_id=862334793]
 layout_mode = 2
 
-[node name="OptionButton" type="OptionButton" parent="VBoxContainer/TabContainer/Video/ResolutionHBoxContainer"]
+[node name="OptionButton" type="OptionButton" parent="VBoxContainer/TabContainer/Video/ResolutionHBoxContainer" unique_id=1876369094]
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
 focus_neighbor_right = NodePath("../../../Controls")
@@ -57,11 +57,11 @@ popup/item_5/id = 5
 popup/item_6/text = "3840x2160"
 popup/item_6/id = 6
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Video/ResolutionHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Video/ResolutionHBoxContainer" unique_id=894083405]
 layout_mode = 2
 text = "Resolution"
 
-[node name="FullscreenCheckBox" type="CheckBox" parent="VBoxContainer/TabContainer/Video"]
+[node name="FullscreenCheckBox" type="CheckBox" parent="VBoxContainer/TabContainer/Video" unique_id=455100052]
 layout_mode = 2
 focus_neighbor_top = NodePath("../ResolutionHBoxContainer/OptionButton")
 focus_neighbor_right = NodePath("../../Controls")
@@ -70,7 +70,7 @@ focus_next = NodePath("../../Controls")
 focus_previous = NodePath("../ResolutionHBoxContainer/OptionButton")
 text = "Fullscreen"
 
-[node name="Controls" type="VBoxContainer" parent="VBoxContainer/TabContainer"]
+[node name="Controls" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=1691951044]
 visible = false
 layout_mode = 2
 focus_neighbor_left = NodePath("../Video")
@@ -80,14 +80,14 @@ focus_next = NodePath("FlipperLeftHBoxContainer/SetKeyButton")
 focus_previous = NodePath("../Video/FullscreenCheckBox")
 metadata/_tab_index = 1
 
-[node name="FlipperLeftHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="FlipperLeftHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=335870813]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer" unique_id=1564700047]
 layout_mode = 2
 text = "Left Flipper"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer" unique_id=567396066 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -96,7 +96,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../..")
 action = "flipper_left"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/FlipperLeftHBoxContainer" unique_id=1285907931 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_left = NodePath("../SetKeyButton")
 focus_neighbor_top = NodePath("../..")
@@ -106,14 +106,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "flipper_left"
 action_key_index = 1
 
-[node name="FlipperRightHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="FlipperRightHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=1111920144]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer" unique_id=565351109]
 layout_mode = 2
 text = "Right Flipper:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer" unique_id=1552564978 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../FlipperLeftHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -122,7 +122,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../FlipperLeftHBoxContainer/SetKeyAltButton")
 action = "flipper_right"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/FlipperRightHBoxContainer" unique_id=1862709998 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_left = NodePath("../SetKeyButton")
 focus_neighbor_top = NodePath("../../FlipperLeftHBoxContainer/SetKeyAltButton")
@@ -133,14 +133,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "flipper_right"
 action_key_index = 1
 
-[node name="BallActionHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="BallActionHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=1667166267]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer" unique_id=767035472]
 layout_mode = 2
 text = "Launch or Reset Ball:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer" unique_id=1231654043 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -149,7 +149,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../FlipperLeftHBoxContainer/SetKeyAltButton")
 action = "ball_action"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallActionHBoxContainer" unique_id=173598793 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
 focus_neighbor_bottom = NodePath("../../BallDodgeUpHBoxContainer/SetKeyAltButton")
@@ -158,14 +158,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "ball_action"
 action_key_index = 1
 
-[node name="BallDodgeUpHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="BallDodgeUpHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=1153881174]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer" unique_id=448772606]
 layout_mode = 2
 text = "Ball up dogde:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer" unique_id=1496899902 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallActionHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -174,7 +174,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../FlipperRightHBoxContainer/SetKeyAltButton")
 action = "ball_dodge_up"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeUpHBoxContainer" unique_id=214406187 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
 focus_neighbor_bottom = NodePath("../../OpenMenuHBoxContainer/SetKeyButton")
@@ -183,14 +183,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "ball_dodge_up"
 action_key_index = 1
 
-[node name="BallDodgeDownHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="BallDodgeDownHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=2062244293]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer" unique_id=326728034]
 layout_mode = 2
 text = "Ball down dodge:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer" unique_id=2009758491 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeUpHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -199,7 +199,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../BallDodgeUpHBoxContainer/SetKeyAltButton")
 action = "ball_dodge_down"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeDownHBoxContainer" unique_id=214191978 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_left = NodePath("../SetKeyButton")
 focus_neighbor_top = NodePath("../../BallDodgeUpHBoxContainer/SetKeyAltButton")
@@ -209,14 +209,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "ball_dodge_down"
 action_key_index = 1
 
-[node name="BallDodgeLeftHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="BallDodgeLeftHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=1140652087]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer" unique_id=772768651]
 layout_mode = 2
 text = "Ball left dodge:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer" unique_id=1407506693 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeDownHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -225,7 +225,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../BallDodgeDownHBoxContainer/SetKeyAltButton")
 action = "ball_dodge_left"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeLeftHBoxContainer" unique_id=809240527 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeDownHBoxContainer/SetKeyAltButton")
 focus_neighbor_bottom = NodePath("../../BallDodgeRightHBoxContainer/SetKeyAltButton")
@@ -234,14 +234,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "ball_dodge_left"
 action_key_index = 1
 
-[node name="BallDodgeRightHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="BallDodgeRightHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=2028915781]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer" unique_id=815380610]
 layout_mode = 2
 text = "Ball right dodge:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer" unique_id=589003939 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeLeftHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -250,7 +250,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../BallDodgeLeftHBoxContainer/SetKeyAltButton")
 action = "ball_dodge_right"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/BallDodgeRightHBoxContainer" unique_id=927551664 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeLeftHBoxContainer/SetKeyAltButton")
 focus_neighbor_bottom = NodePath("../../OpenMenuHBoxContainer/SetKeyAltButton")
@@ -259,14 +259,14 @@ focus_previous = NodePath("../SetKeyButton")
 action = "ball_dodge_right"
 action_key_index = 1
 
-[node name="OpenMenuHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls"]
+[node name="OpenMenuHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Controls" unique_id=405042092]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer" unique_id=1398021054]
 layout_mode = 2
 text = "Back to Menu:"
 
-[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyButton" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer" unique_id=1474159092 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../BallDodgeRightHBoxContainer/SetKeyButton")
 focus_neighbor_right = NodePath("../SetKeyAltButton")
@@ -275,7 +275,7 @@ focus_next = NodePath("../SetKeyAltButton")
 focus_previous = NodePath("../../BallDodgeRightHBoxContainer/SetKeyAltButton")
 action = "open_menu"
 
-[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer" instance=ExtResource("2_4gnv0")]
+[node name="SetKeyAltButton" parent="VBoxContainer/TabContainer/Controls/OpenMenuHBoxContainer" unique_id=620441928 instance=ExtResource("2_4gnv0")]
 layout_mode = 2
 focus_neighbor_left = NodePath("../SetKeyButton")
 focus_neighbor_top = NodePath("../../BallDodgeRightHBoxContainer/SetKeyAltButton")
@@ -285,7 +285,7 @@ focus_previous = NodePath("../SetKeyButton")
 action = "open_menu"
 action_key_index = 1
 
-[node name="Sound" type="VBoxContainer" parent="VBoxContainer/TabContainer"]
+[node name="Sound" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=266074518]
 visible = false
 layout_mode = 2
 focus_neighbor_left = NodePath("../Controls")
@@ -293,14 +293,14 @@ focus_neighbor_right = NodePath("../Video")
 focus_neighbor_bottom = NodePath("FXHBoxContainer/HSlider")
 metadata/_tab_index = 2
 
-[node name="FXHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Sound"]
+[node name="FXHBoxContainer" type="HBoxContainer" parent="VBoxContainer/TabContainer/Sound" unique_id=359558959]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Sound/FXHBoxContainer"]
+[node name="Label" type="Label" parent="VBoxContainer/TabContainer/Sound/FXHBoxContainer" unique_id=400032663]
 layout_mode = 2
 text = "Volume"
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/TabContainer/Sound/FXHBoxContainer"]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/TabContainer/Sound/FXHBoxContainer" unique_id=2139343464]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 focus_neighbor_top = NodePath("../..")
@@ -309,17 +309,17 @@ focus_next = NodePath("../../../../HBoxContainer/SaveButton")
 max_value = 1.0
 step = 0.05
 
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1305637026]
 layout_mode = 2
 
-[node name="SaveButton" type="Button" parent="VBoxContainer/HBoxContainer"]
+[node name="SaveButton" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=377943347]
 layout_mode = 2
 focus_neighbor_left = NodePath("../CancelButton")
 focus_neighbor_top = NodePath("../../TabContainer/Video")
 focus_previous = NodePath("../../TabContainer/Controls")
 text = "Save"
 
-[node name="CancelButton" type="Button" parent="VBoxContainer/HBoxContainer"]
+[node name="CancelButton" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=834682633]
 layout_mode = 2
 focus_neighbor_top = NodePath("../../TabContainer/Video")
 focus_neighbor_right = NodePath("../SaveButton")

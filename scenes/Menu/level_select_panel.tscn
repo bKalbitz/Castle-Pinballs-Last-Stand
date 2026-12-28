@@ -1,23 +1,23 @@
-[gd_scene load_steps=2 format=3 uid="uid://buh7ih2pnh45l"]
+[gd_scene format=3 uid="uid://buh7ih2pnh45l"]
 
 [ext_resource type="Script" uid="uid://civtghjf5odb3" path="res://scenes/Menu/level_select_panel.gd" id="1_vkk2u"]
 
-[node name="LevelSelectPanel" type="Panel"]
+[node name="LevelSelectPanel" type="Panel" unique_id=1591142845]
 custom_minimum_size = Vector2(320, 240)
 offset_right = 959.0
 offset_bottom = 542.0
 script = ExtResource("1_vkk2u")
 
-[node name="LevelSelectBoxContainer" type="VBoxContainer" parent="."]
+[node name="LevelSelectBoxContainer" type="VBoxContainer" parent="." unique_id=625078173]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Levels" type="Label" parent="LevelSelectBoxContainer"]
+[node name="Levels" type="Label" parent="LevelSelectBoxContainer" unique_id=85949755]
 layout_mode = 2
 text = "Select a level"
 
-[node name="BackButton" type="Button" parent="LevelSelectBoxContainer"]
+[node name="BackButton" type="Button" parent="LevelSelectBoxContainer" unique_id=1274596768]
 layout_mode = 2
 text = "Back
 "

@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://monw6cpvr0ju"]
+[gd_scene format=3 uid="uid://monw6cpvr0ju"]
 
 [ext_resource type="Script" uid="uid://dkrppnnb4g0io" path="res://scenes/ingame/level/castle_pinball.gd" id="1_bdgoo"]
 [ext_resource type="Texture2D" uid="uid://pr22vnkfqm8f" path="res://textures/grass.png" id="2_khtj2"]
@@ -39,61 +39,61 @@ _data = {
 }
 point_count = 7
 
-[node name="Level" type="Node2D"]
+[node name="Level" type="Node2D" unique_id=75314064]
 script = ExtResource("1_bdgoo")
 
-[node name="GrassBackground" type="Polygon2D" parent="."]
+[node name="GrassBackground" type="Polygon2D" parent="." unique_id=1948926234]
 z_index = -1
 texture_repeat = 2
 texture = ExtResource("2_khtj2")
 polygon = PackedVector2Array(-182, -190, 2315, -187, 2312, 2298, -400, 2298)
 
-[node name="LeftBoarder" type="StaticBody2D" parent="."]
+[node name="LeftBoarder" type="StaticBody2D" parent="." unique_id=1971557886]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="LeftBoarder"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="LeftBoarder" unique_id=4224624]
 polygon = PackedVector2Array(421, -25, 373, 1, 210, 29, 149, 66, 104, 112, 92, 164, 78, 230, 69, 303, 150, 1730, 800, 2080, 800, 2160, 0, 2160, 0, 0)
 
-[node name="CastlePolygon" type="Polygon2D" parent="LeftBoarder"]
+[node name="CastlePolygon" type="Polygon2D" parent="LeftBoarder" unique_id=605296802]
 texture_repeat = 2
 polygon = PackedVector2Array(150, 1730, 800, 2080, 800, 2160, 0, 2160, 0, 1730)
 
-[node name="Polygon2D" type="Polygon2D" parent="LeftBoarder"]
+[node name="Polygon2D" type="Polygon2D" parent="LeftBoarder" unique_id=442441433]
 texture_repeat = 2
 texture = ExtResource("3_8cx3y")
 polygon = PackedVector2Array(0, 0, 50, 0, 415, -22, 371, 2, 208, 30, 148, 66, 104, 111, 92, 166, 78, 230, 70, 303, 150, 1730, 0, 1730)
 
-[node name="CastleTexture" type="TextureRect" parent="LeftBoarder"]
+[node name="CastleTexture" type="TextureRect" parent="LeftBoarder" unique_id=1530318143]
 z_index = 1
 offset_top = 1675.0
 offset_right = 801.0
 offset_bottom = 2160.0
 texture = ExtResource("4_hcfqd")
 
-[node name="RightBorder" type="StaticBody2D" parent="."]
+[node name="RightBorder" type="StaticBody2D" parent="." unique_id=961118306]
 
-[node name="CastlePolygon2D" type="Polygon2D" parent="RightBorder"]
+[node name="CastlePolygon2D" type="Polygon2D" parent="RightBorder" unique_id=157816368]
 polygon = PackedVector2Array(1770, 1730, 1120, 2080, 1120, 2160, 1920, 2160, 1920, 1730)
 
-[node name="CastleCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder"]
+[node name="CastleCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder" unique_id=1724133357]
 polygon = PackedVector2Array(1780, 1730, 1120, 2080, 1120, 2160, 1920, 2160, 1920, 1730)
 
-[node name="LeftLauncherCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder"]
+[node name="LeftLauncherCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder" unique_id=654390488]
 polygon = PackedVector2Array(1758, 1730, 1810, 540, 1789, 422, 1717, 336, 1624, 281, 1524, 250, 1423, 250, 1423, 184, 1534, 184, 1648, 225, 1765, 298, 1845, 408, 1858, 543, 1810, 1730)
 
-[node name="RightLauncherCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder"]
+[node name="RightLauncherCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder" unique_id=173703837]
 polygon = PackedVector2Array(1889, 1730, 1934, 542, 1926, 390, 1881, 295, 1795, 209, 1673, 127, 1435, 110, 1426, -25, 2066, 0, 1955, 1730)
 
-[node name="LeftLauncherPolygon2d" type="Polygon2D" parent="RightBorder"]
+[node name="LeftLauncherPolygon2d" type="Polygon2D" parent="RightBorder" unique_id=1687308775]
 texture_repeat = 2
 texture = ExtResource("3_8cx3y")
 polygon = PackedVector2Array(1758, 1730, 1810, 540, 1789, 422, 1717, 336, 1624, 281, 1524, 250, 1423, 250, 1423, 184, 1534, 184, 1648, 225, 1765, 298, 1845, 408, 1858, 543, 1810, 1730)
 
-[node name="RightLauncherPolygon2D" type="Polygon2D" parent="RightBorder"]
+[node name="RightLauncherPolygon2D" type="Polygon2D" parent="RightBorder" unique_id=281734215]
 texture_repeat = 2
 texture = ExtResource("3_8cx3y")
 polygon = PackedVector2Array(1889, 1730, 1934, 542, 1926, 390, 1881, 295, 1795, 209, 1673, 127, 1435, 110, 1426, 0, 2066, 0, 1955, 1730)
 
-[node name="CastleTexture" type="TextureRect" parent="RightBorder"]
+[node name="CastleTexture" type="TextureRect" parent="RightBorder" unique_id=26001191]
 z_index = 2
 offset_left = 1119.0
 offset_top = 1676.0
@@ -101,80 +101,81 @@ offset_right = 1920.0
 offset_bottom = 2161.0
 texture = ExtResource("5_vs11d")
 
-[node name="LevelBottom" type="Area2D" parent="."]
+[node name="LevelBottom" type="Area2D" parent="." unique_id=194819818]
 
-[node name="OutOfBounds" type="CollisionShape2D" parent="LevelBottom"]
+[node name="OutOfBounds" type="CollisionShape2D" parent="LevelBottom" unique_id=490621634]
 position = Vector2(916, 2184)
 shape = SubResource("RectangleShape2D_pq8q7")
 
-[node name="LeftFlipper" parent="." instance=ExtResource("6_wui44")]
+[node name="LeftFlipper" parent="." unique_id=836172666 instance=ExtResource("6_wui44")]
 position = Vector2(802, 2085)
 
-[node name="RightFlipper" parent="." instance=ExtResource("6_wui44")]
+[node name="RightFlipper" parent="." unique_id=1539614554 instance=ExtResource("6_wui44")]
 position = Vector2(1120, 2085)
 rotation = -3.1415927
 scale = Vector2(1, -1)
 right_side = true
 input_key = "flipper_right"
+initial_deg = 168
 
-[node name="TopBoarder" type="StaticBody2D" parent="."]
+[node name="TopBoarder" type="StaticBody2D" parent="." unique_id=184515004]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TopBoarder"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TopBoarder" unique_id=1870959260]
 polygon = PackedVector2Array(0, 0, 960, -50, 1920, 0, 1920, -100, 0, -100)
 
-[node name="Polygon2D" type="Polygon2D" parent="TopBoarder"]
+[node name="Polygon2D" type="Polygon2D" parent="TopBoarder" unique_id=1145735733]
 polygon = PackedVector2Array(0, 0, 960, -50, 1920, 0, 1920, -100, 0, -100)
 
-[node name="TreeLine" parent="." instance=ExtResource("7_grja1")]
+[node name="TreeLine" parent="." unique_id=1736800440 instance=ExtResource("7_grja1")]
 curve = SubResource("Curve2D_8k4ju")
 
-[node name="RightTreeLine" parent="." instance=ExtResource("7_grja1")]
+[node name="RightTreeLine" parent="." unique_id=1238493689 instance=ExtResource("7_grja1")]
 curve = SubResource("Curve2D_l8v81")
 
-[node name="TopLauncherTreeLine" parent="." instance=ExtResource("7_grja1")]
+[node name="TopLauncherTreeLine" parent="." unique_id=1965261187 instance=ExtResource("7_grja1")]
 curve = SubResource("Curve2D_vyht1")
 
-[node name="BottomLauncherTreeLine2" parent="." instance=ExtResource("7_grja1")]
+[node name="BottomLauncherTreeLine2" parent="." unique_id=621586056 instance=ExtResource("7_grja1")]
 curve = SubResource("Curve2D_bf3um")
 
-[node name="LaunchArea2D" parent="." instance=ExtResource("8_3ilpu")]
+[node name="LaunchArea2D" parent="." unique_id=1103437005 instance=ExtResource("8_3ilpu")]
 position = Vector2(1855, 1690)
 
-[node name="BumperTower" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower" parent="." unique_id=648295382 instance=ExtResource("9_6dtu6")]
 position = Vector2(1468, 1166)
 
-[node name="BumperTower2" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower2" parent="." unique_id=606436644 instance=ExtResource("9_6dtu6")]
 position = Vector2(432, 1140)
 
-[node name="BumperTower3" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower3" parent="." unique_id=300407118 instance=ExtResource("9_6dtu6")]
 position = Vector2(720, 1528)
 
-[node name="BumperTower4" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower4" parent="." unique_id=1798238327 instance=ExtResource("9_6dtu6")]
 position = Vector2(1156, 1532)
 
-[node name="BumperTower5" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower5" parent="." unique_id=40862537 instance=ExtResource("9_6dtu6")]
 position = Vector2(546, 669)
 
-[node name="BumperTower6" parent="." instance=ExtResource("9_6dtu6")]
+[node name="BumperTower6" parent="." unique_id=698237320 instance=ExtResource("9_6dtu6")]
 position = Vector2(1326, 677)
 
-[node name="LeftSingShot" parent="." instance=ExtResource("10_cibsy")]
+[node name="LeftSingShot" parent="." unique_id=384787130 instance=ExtResource("10_cibsy")]
 position = Vector2(409.00003, 1676)
 scale = Vector2(5, 5)
 
-[node name="RightSingShot" parent="." instance=ExtResource("11_lmqjp")]
+[node name="RightSingShot" parent="." unique_id=771585014 instance=ExtResource("11_lmqjp")]
 position = Vector2(319.00003, 230)
 scale = Vector2(5, 5)
 
-[node name="RightSingShot2" parent="." instance=ExtResource("11_lmqjp")]
+[node name="RightSingShot2" parent="." unique_id=2063265487 instance=ExtResource("11_lmqjp")]
 position = Vector2(1529, 1647)
 scale = Vector2(5, 5)
 
-[node name="LeftSingShot2" parent="." instance=ExtResource("10_cibsy")]
+[node name="LeftSingShot2" parent="." unique_id=1310370009 instance=ExtResource("10_cibsy")]
 position = Vector2(1080, 981)
 scale = Vector2(3, 3)
 
-[node name="RightSingShot3" parent="." instance=ExtResource("11_lmqjp")]
+[node name="RightSingShot3" parent="." unique_id=1969727232 instance=ExtResource("11_lmqjp")]
 position = Vector2(759, 978)
 scale = Vector2(3, 3)
 

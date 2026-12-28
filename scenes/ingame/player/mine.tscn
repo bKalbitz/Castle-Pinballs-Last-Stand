@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://p46im7853u2q"]
+[gd_scene format=3 uid="uid://p46im7853u2q"]
 
 [ext_resource type="Script" uid="uid://ofigslmd78yi" path="res://scenes/ingame/player/mine.gd" id="1_whxtr"]
 [ext_resource type="Texture2D" uid="uid://bfdpxmdmj4hbs" path="res://textures/mine.png" id="2_2jnad"]
@@ -26,7 +26,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_jge57")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -34,29 +34,29 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_qxxwe"]
 radius = 129.09686
 
-[node name="Mine" type="Node2D"]
+[node name="Mine" type="Node2D" unique_id=400290498]
 script = ExtResource("1_whxtr")
 
-[node name="MineArea2D" type="Area2D" parent="."]
+[node name="MineArea2D" type="Area2D" parent="." unique_id=1064166728]
 
-[node name="Sprite2D" type="Sprite2D" parent="MineArea2D"]
+[node name="Sprite2D" type="Sprite2D" parent="MineArea2D" unique_id=1674578907]
 texture = ExtResource("2_2jnad")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="MineArea2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MineArea2D" unique_id=974318303]
 position = Vector2(0, 5)
 scale = Vector2(1, 0.7)
 shape = SubResource("CircleShape2D_o0u11")
 
-[node name="ExplosionArea2D" type="Area2D" parent="."]
+[node name="ExplosionArea2D" type="Area2D" parent="." unique_id=1983819246]
 visible = false
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ExplosionArea2D"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ExplosionArea2D" unique_id=393001851]
 sprite_frames = SubResource("SpriteFrames_lrif0")
 frame = 2
 frame_progress = 0.35397556
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ExplosionArea2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExplosionArea2D" unique_id=295245545]
 shape = SubResource("CircleShape2D_qxxwe")
 
-[node name="ExplosionSound" type="AudioStreamPlayer2D" parent="."]
+[node name="ExplosionSound" type="AudioStreamPlayer2D" parent="." unique_id=1526814077]
 stream = ExtResource("7_2jnad")

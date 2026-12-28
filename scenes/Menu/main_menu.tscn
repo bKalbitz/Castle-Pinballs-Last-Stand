@@ -1,35 +1,35 @@
-[gd_scene load_steps=5 format=3 uid="uid://dbgmenm6ty21i"]
+[gd_scene format=3 uid="uid://dbgmenm6ty21i"]
 
 [ext_resource type="Script" uid="uid://btls1hm7i8vpi" path="res://scenes/Menu/main_menu.gd" id="1_k0vh8"]
 [ext_resource type="PackedScene" uid="uid://de8mguooq5oru" path="res://scenes/Menu/option_menu_panel.tscn" id="2_ymy3e"]
 [ext_resource type="PackedScene" uid="uid://buh7ih2pnh45l" path="res://scenes/Menu/level_select_panel.tscn" id="3_8mcyk"]
 [ext_resource type="PackedScene" uid="uid://bm5taaqsvc3wo" path="res://scenes/Menu/high_scores_panel.tscn" id="4_evs2v"]
 
-[node name="MainMenu" type="Node2D"]
+[node name="MainMenu" type="Node2D" unique_id=1079667855]
 script = ExtResource("1_k0vh8")
 
-[node name="MainMenuPanel" type="Panel" parent="."]
+[node name="MainMenuPanel" type="Panel" parent="." unique_id=1586818637]
 custom_minimum_size = Vector2(320, 240)
 offset_right = 959.0
 offset_bottom = 542.0
 
-[node name="MainMenuVBoxContainer" type="VBoxContainer" parent="MainMenuPanel"]
+[node name="MainMenuVBoxContainer" type="VBoxContainer" parent="MainMenuPanel" unique_id=443735901]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="MainMenuTitle" type="Label" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="MainMenuTitle" type="Label" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=1780935420]
 layout_mode = 2
 text = "Castle Pinball's Last Stand"
 
-[node name="ContinueButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="ContinueButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=1169133358]
 layout_mode = 2
 focus_neighbor_bottom = NodePath("../NewGameButton")
 focus_next = NodePath("../NewGameButton")
 focus_previous = NodePath("../ExitButton")
 text = "Coninue Game"
 
-[node name="NewGameButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="NewGameButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=1975273135]
 layout_mode = 2
 focus_neighbor_top = NodePath("../ContinueButton")
 focus_neighbor_bottom = NodePath("../HighscoreButton")
@@ -38,7 +38,7 @@ focus_previous = NodePath("../ContinueButton")
 text = "New Game
 "
 
-[node name="HighscoreButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="HighscoreButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=1175328107]
 layout_mode = 2
 focus_neighbor_top = NodePath("../NewGameButton")
 focus_neighbor_bottom = NodePath("../OptionButton")
@@ -46,7 +46,7 @@ focus_next = NodePath("../OptionButton")
 focus_previous = NodePath("../NewGameButton")
 text = "Highscore"
 
-[node name="OptionButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="OptionButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=633191707]
 layout_mode = 2
 focus_neighbor_top = NodePath("../HighscoreButton")
 focus_neighbor_bottom = NodePath("../ExitButton")
@@ -54,22 +54,22 @@ focus_next = NodePath("../ExitButton")
 focus_previous = NodePath("../HighscoreButton")
 text = "Options"
 
-[node name="ExitButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer"]
+[node name="ExitButton" type="Button" parent="MainMenuPanel/MainMenuVBoxContainer" unique_id=1965125628]
 layout_mode = 2
 focus_neighbor_top = NodePath("../OptionButton")
 focus_next = NodePath("../ContinueButton")
 focus_previous = NodePath("../OptionButton")
 text = "Exit"
 
-[node name="MenuCamera2D" type="Camera2D" parent="."]
+[node name="MenuCamera2D" type="Camera2D" parent="." unique_id=1207548797]
 
-[node name="OptionMenuPanel" parent="." instance=ExtResource("2_ymy3e")]
+[node name="OptionMenuPanel" parent="." unique_id=1137887283 instance=ExtResource("2_ymy3e")]
 visible = false
 
-[node name="LevelSelectPanel" parent="." instance=ExtResource("3_8mcyk")]
+[node name="LevelSelectPanel" parent="." unique_id=368495653 instance=ExtResource("3_8mcyk")]
 visible = false
 
-[node name="HighScoresPanel" parent="." instance=ExtResource("4_evs2v")]
+[node name="HighScoresPanel" parent="." unique_id=1419065402 instance=ExtResource("4_evs2v")]
 visible = false
 
 [connection signal="pressed" from="MainMenuPanel/MainMenuVBoxContainer/ContinueButton" to="." method="_on_continue_button_pressed"]

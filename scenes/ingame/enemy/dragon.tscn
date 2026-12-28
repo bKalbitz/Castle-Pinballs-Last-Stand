@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://3qnhv5mp2wm0"]
+[gd_scene format=3 uid="uid://3qnhv5mp2wm0"]
 
 [ext_resource type="Script" uid="uid://bih8vnfoc5s1" path="res://scenes/ingame/enemy/dragon.gd" id="1_u4q5y"]
 [ext_resource type="Texture2D" uid="uid://bej3nb5yst54h" path="res://textures/dragon.png" id="2_u4q5y"]
@@ -12,7 +12,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_u4q5y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -41,10 +41,10 @@ scale_min = 0.5
 scale_over_velocity_min = 1.0
 scale_over_velocity_max = 2.0
 
-[node name="Dragon" type="Area2D" groups=["reset_game_group"]]
+[node name="Dragon" type="Area2D" unique_id=998988498 groups=["reset_game_group"]]
 script = ExtResource("1_u4q5y")
 
-[node name="ShadowSprite2D" type="Sprite2D" parent="."]
+[node name="ShadowSprite2D" type="Sprite2D" parent="." unique_id=2123389771]
 modulate = Color(0, 0, 0, 0.39215687)
 z_index = -1
 position = Vector2(30.999998, 87)
@@ -53,14 +53,14 @@ scale = Vector2(1, 0.75)
 skew = -0.7853982
 texture = ExtResource("2_u4q5y")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1606075405]
 sprite_frames = SubResource("SpriteFrames_a6hql")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=758515869]
 position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_cqi7j")
 
-[node name="OnHitParticle" type="GPUParticles2D" parent="."]
+[node name="OnHitParticle" type="GPUParticles2D" parent="." unique_id=466830978]
 position = Vector2(0, -10)
 emitting = false
 texture = ExtResource("3_vuuys")
@@ -69,10 +69,10 @@ explosiveness = 0.81
 randomness = 0.12
 process_material = SubResource("ParticleProcessMaterial_lkbtl")
 
-[node name="DamageSound" type="AudioStreamPlayer2D" parent="."]
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=1775077540]
 stream = ExtResource("4_wtgvj")
 
-[node name="DamageIndicator" parent="." instance=ExtResource("5_gny0a")]
+[node name="DamageIndicator" parent="." unique_id=1055988317 instance=ExtResource("5_gny0a")]
 position = Vector2(0, -63)
 
 [connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]

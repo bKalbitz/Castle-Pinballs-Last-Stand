@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bri65okcm4m4d"]
+[gd_scene format=3 uid="uid://bri65okcm4m4d"]
 
 [ext_resource type="Texture2D" uid="uid://cq5vbrxyg2qu4" path="res://textures/skeleton_warrior.png" id="1_760gm"]
 [ext_resource type="Script" uid="uid://cf6qfgjhs7ult" path="res://scenes/ingame/enemy/skeleton_warrior.gd" id="1_cqi7j"]
@@ -12,7 +12,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_760gm")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -41,10 +41,10 @@ scale_min = 0.5
 scale_over_velocity_min = 1.0
 scale_over_velocity_max = 2.0
 
-[node name="SleletonWarrior" type="Area2D" groups=["reset_game_group"]]
+[node name="SleletonWarrior" type="Area2D" unique_id=772747052 groups=["reset_game_group"]]
 script = ExtResource("1_cqi7j")
 
-[node name="ShadowSprite2D" type="Sprite2D" parent="."]
+[node name="ShadowSprite2D" type="Sprite2D" parent="." unique_id=1974470025]
 modulate = Color(0, 0, 0, 0.39215687)
 z_index = -1
 position = Vector2(15.999999, 45.999996)
@@ -53,14 +53,14 @@ scale = Vector2(-1, 0.75)
 skew = -0.7853982
 texture = ExtResource("1_760gm")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1762562710]
 sprite_frames = SubResource("SpriteFrames_a6hql")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=450573773]
 position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_cqi7j")
 
-[node name="OnHitParticle" type="GPUParticles2D" parent="."]
+[node name="OnHitParticle" type="GPUParticles2D" parent="." unique_id=283646359]
 position = Vector2(0, -10)
 emitting = false
 texture = ExtResource("2_a6hql")
@@ -69,10 +69,10 @@ explosiveness = 0.81
 randomness = 0.12
 process_material = SubResource("ParticleProcessMaterial_lkbtl")
 
-[node name="DamageSound" type="AudioStreamPlayer2D" parent="."]
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=476243574]
 stream = ExtResource("4_7h3ns")
 
-[node name="DamageIndicator" parent="." instance=ExtResource("5_rkvil")]
+[node name="DamageIndicator" parent="." unique_id=2053084792 instance=ExtResource("5_rkvil")]
 position = Vector2(0, -29)
 
 [connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]

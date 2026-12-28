@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://c3oosx7g2a303"]
+[gd_scene format=3 uid="uid://c3oosx7g2a303"]
 
 [ext_resource type="Texture2D" uid="uid://dys4ra64fqlee" path="res://textures/ball.png" id="1_qipw8"]
 [ext_resource type="Script" uid="uid://wfia6g4rp0e1" path="res://scenes/ingame/player/ball_spawn.gd" id="1_v8hgl"]
@@ -7,15 +7,15 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_v8hgl"]
 radius = 16.03122
 
-[node name="BallSpawn" type="RigidBody2D" groups=["reset_game_group"]]
+[node name="BallSpawn" type="RigidBody2D" unique_id=1018368103 groups=["reset_game_group"]]
 script = ExtResource("1_v8hgl")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1191111995]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_qipw8")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2113873948]
 shape = SubResource("CircleShape2D_v8hgl")
 
-[node name="LaunchSound" type="AudioStreamPlayer2D" parent="."]
+[node name="LaunchSound" type="AudioStreamPlayer2D" parent="." unique_id=33238464]
 stream = ExtResource("3_0e4e1")

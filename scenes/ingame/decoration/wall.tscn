@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cmdnmiqt8dmud"]
+[gd_scene format=3 uid="uid://cmdnmiqt8dmud"]
 
 [ext_resource type="Script" uid="uid://s4vj7o0hco2w" path="res://scenes/ingame/decoration/tree.gd" id="1_y4f30"]
 [ext_resource type="Texture2D" uid="uid://bwqiuv6xgdtri" path="res://textures/castlewall.png" id="2_y4f30"]
@@ -29,17 +29,17 @@ hue_variation_max = 0.99999994
 anim_speed_min = 1.02
 anim_speed_max = 4.06
 
-[node name="Wall" type="Area2D"]
+[node name="Wall" type="Area2D" unique_id=996242591]
 script = ExtResource("1_y4f30")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1421929439]
 texture = ExtResource("2_y4f30")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1201037996]
 position = Vector2(0.5, 2)
 shape = SubResource("RectangleShape2D_nnvrw")
 
-[node name="TreeHitParticle" type="GPUParticles2D" parent="."]
+[node name="TreeHitParticle" type="GPUParticles2D" parent="." unique_id=1884490644]
 emitting = false
 amount = 30
 lifetime = 0.5

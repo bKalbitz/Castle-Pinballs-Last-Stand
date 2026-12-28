@@ -1,13 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://chob2s1ucn3wl"]
+[gd_scene format=3 uid="uid://chob2s1ucn3wl"]
 
 [ext_resource type="Script" uid="uid://dbop1nrkph60b" path="res://scenes/ingame/player/level_up_hud.gd" id="1_noasq"]
 
-[node name="LevelUpHud" type="Panel"]
+[node name="LevelUpHud" type="Panel" unique_id=1386365610]
 offset_right = 373.0
 offset_bottom = 170.0
 script = ExtResource("1_noasq")
 
-[node name="VBox" type="VBoxContainer" parent="."]
+[node name="VBox" type="VBoxContainer" parent="." unique_id=847938453]
 process_mode = 3
 z_index = 5
 layout_mode = 0
@@ -15,16 +15,16 @@ offset_right = 374.0
 offset_bottom = 170.0
 alignment = 1
 
-[node name="Label" type="Label" parent="VBox"]
+[node name="Label" type="Label" parent="VBox" unique_id=1034113881]
 layout_mode = 2
 text = "Level up"
 horizontal_alignment = 1
 
-[node name="HBox" type="HBoxContainer" parent="VBox"]
+[node name="HBox" type="HBoxContainer" parent="VBox" unique_id=1977744440]
 layout_mode = 2
 alignment = 1
 
-[node name="Upgrade1Button" type="Button" parent="VBox/HBox"]
+[node name="Upgrade1Button" type="Button" parent="VBox/HBox" unique_id=860531962]
 layout_mode = 2
 focus_neighbor_left = NodePath("../Upgrade3Button")
 focus_neighbor_right = NodePath("../Upgrade2Button")
@@ -32,7 +32,7 @@ focus_next = NodePath("../Upgrade2Button")
 focus_previous = NodePath("../Upgrade3Button")
 text = "Chose one"
 
-[node name="Upgrade2Button" type="Button" parent="VBox/HBox"]
+[node name="Upgrade2Button" type="Button" parent="VBox/HBox" unique_id=1988000060]
 layout_mode = 2
 focus_neighbor_left = NodePath("../Upgrade1Button")
 focus_neighbor_right = NodePath("../Upgrade3Button")
@@ -40,7 +40,7 @@ focus_next = NodePath("../Upgrade3Button")
 focus_previous = NodePath("../Upgrade1Button")
 text = "Chose one"
 
-[node name="Upgrade3Button" type="Button" parent="VBox/HBox"]
+[node name="Upgrade3Button" type="Button" parent="VBox/HBox" unique_id=2055524390]
 layout_mode = 2
 focus_neighbor_left = NodePath("../Upgrade2Button")
 focus_neighbor_right = NodePath("../Upgrade1Button")
@@ -48,7 +48,7 @@ focus_next = NodePath("../Upgrade1Button")
 focus_previous = NodePath("../Upgrade2Button")
 text = "Chose one"
 
-[node name="DescriptionLabel" type="Label" parent="VBox"]
+[node name="DescriptionLabel" type="Label" parent="VBox" unique_id=923118350]
 layout_mode = 2
 text = "Upgrade text"
 horizontal_alignment = 1

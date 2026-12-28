@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://cdu57vyksybj5"]
+[gd_scene format=3 uid="uid://cdu57vyksybj5"]
 
 [ext_resource type="Script" uid="uid://176h86l343o2" path="res://scenes/ingame/player/launch_area_2d.gd" id="1_5n8wi"]
 [ext_resource type="Texture2D" uid="uid://gon0ibs6u6n3" path="res://textures/cannon.png" id="2_mvbye"]
@@ -53,14 +53,14 @@ scale_curve = SubResource("CurveTexture_wlils")
 color = Color(1, 0.9372549, 0, 1)
 alpha_curve = SubResource("CurveTexture_bf3um")
 
-[node name="LaunchArea2D" type="Area2D"]
+[node name="LaunchArea2D" type="Area2D" unique_id=643248066]
 script = ExtResource("1_5n8wi")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=712670681]
 position = Vector2(3.5, 1)
 shape = SubResource("RectangleShape2D_l8v81")
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1481243461]
 z_index = 3
 offset_left = 52.0
 offset_top = -37.0
@@ -68,12 +68,12 @@ offset_right = 82.0
 offset_bottom = 40.0
 fill_mode = 3
 
-[node name="CannonSprite" type="Sprite2D" parent="."]
+[node name="CannonSprite" type="Sprite2D" parent="." unique_id=817271703]
 z_index = 1
 position = Vector2(0, -22)
 texture = ExtResource("2_mvbye")
 
-[node name="CannonFireParticle" type="GPUParticles2D" parent="."]
+[node name="CannonFireParticle" type="GPUParticles2D" parent="." unique_id=119926441]
 position = Vector2(0, -74)
 emitting = false
 amount = 80
@@ -85,7 +85,7 @@ trail_lifetime = 0.1
 trail_section_subdivisions = 3
 process_material = SubResource("ParticleProcessMaterial_bf3um")
 
-[node name="ShootSound" type="AudioStreamPlayer2D" parent="."]
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1081734293]
 stream = ExtResource("3_6g76s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

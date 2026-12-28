@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bndva3ppps5pw"]
+[gd_scene format=3 uid="uid://bndva3ppps5pw"]
 
 [ext_resource type="Script" uid="uid://catq15n4ms4f6" path="res://scenes/ingame/player/tower_shooting_particles.gd" id="1_wyqe5"]
 [ext_resource type="AudioStream" uid="uid://by0cyap4wm3l4" path="res://sounds/tower_shoot.wav" id="2_shfck"]
@@ -24,7 +24,7 @@ scale_max = 5.0
 color = Color(0.82188076, 0.7044412, 7.70092e-07, 1)
 alpha_curve = SubResource("CurveTexture_2bchx")
 
-[node name="TowerShootingParticles" type="GPUParticles2D" groups=["reset_game_group"]]
+[node name="TowerShootingParticles" type="GPUParticles2D" unique_id=705042031 groups=["reset_game_group"]]
 z_index = 1
 emitting = false
 one_shot = true
@@ -34,7 +34,7 @@ trail_lifetime = 0.06
 process_material = SubResource("ParticleProcessMaterial_ljs0w")
 script = ExtResource("1_wyqe5")
 
-[node name="ShootSound" type="AudioStreamPlayer2D" parent="."]
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1017066427]
 stream = ExtResource("2_shfck")
 
 [connection signal="finished" from="." to="." method="_on_finished"]

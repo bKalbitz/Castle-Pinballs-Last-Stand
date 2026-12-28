@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://2fckokjpd5an"]
+[gd_scene format=3 uid="uid://2fckokjpd5an"]
 
 [ext_resource type="Script" uid="uid://5gka7xhl6hjs" path="res://scenes/ingame/player/infantery.gd" id="1_116ku"]
 [ext_resource type="Texture2D" uid="uid://cfmaop6monav6" path="res://textures/infantry.png" id="1_lu01b"]
@@ -12,7 +12,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_lu01b")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -41,18 +41,18 @@ scale_min = 0.5
 scale_over_velocity_min = 1.0
 scale_over_velocity_max = 2.0
 
-[node name="Infantery" type="Area2D"]
+[node name="Infantery" type="Area2D" unique_id=712771050]
 script = ExtResource("1_116ku")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=645074758]
 sprite_frames = SubResource("SpriteFrames_116ku")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=9992942]
 visible = false
 position = Vector2(-1.5, -0.5)
 shape = SubResource("RectangleShape2D_2igx8")
 
-[node name="ShadowSprite2D" type="Sprite2D" parent="."]
+[node name="ShadowSprite2D" type="Sprite2D" parent="." unique_id=712719864]
 modulate = Color(0, 0, 0, 0.39215687)
 position = Vector2(13.999997, 43.000004)
 rotation = -3.1415927
@@ -60,11 +60,11 @@ scale = Vector2(-1, 0.75)
 skew = -0.7853982
 texture = ExtResource("1_lu01b")
 
-[node name="AtackTimer" type="Timer" parent="."]
+[node name="AtackTimer" type="Timer" parent="." unique_id=516423184]
 wait_time = 0.5
 one_shot = true
 
-[node name="OnHitParticle" type="GPUParticles2D" parent="."]
+[node name="OnHitParticle" type="GPUParticles2D" parent="." unique_id=307226747]
 position = Vector2(0, -10)
 emitting = false
 texture = ExtResource("3_mih5n")
@@ -73,13 +73,13 @@ explosiveness = 0.81
 randomness = 0.12
 process_material = SubResource("ParticleProcessMaterial_o7fin")
 
-[node name="DamageSound" type="AudioStreamPlayer2D" parent="."]
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=1918247188]
 stream = ExtResource("4_dhc7r")
 
-[node name="AtackedTimer" type="Timer" parent="."]
+[node name="AtackedTimer" type="Timer" parent="." unique_id=11449403]
 one_shot = true
 
-[node name="DamageIndicator" parent="." instance=ExtResource("5_dhc7r")]
+[node name="DamageIndicator" parent="." unique_id=1863018382 instance=ExtResource("5_dhc7r")]
 position = Vector2(0, -29)
 
 [connection signal="finished" from="OnHitParticle" to="." method="_on_on_hit_particle_finished"]

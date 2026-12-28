@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://b5ijdtpb04gh0"]
+[gd_scene format=3 uid="uid://b5ijdtpb04gh0"]
 
 [ext_resource type="Script" uid="uid://bk7m5tq3qfv2m" path="res://scenes/ingame/enemy/minotaur.gd" id="1_j83iw"]
 [ext_resource type="Texture2D" uid="uid://bfnofpow1ql8n" path="res://textures/minotaur.png" id="2_j83iw"]
@@ -12,7 +12,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_j83iw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -41,10 +41,10 @@ scale_min = 0.5
 scale_over_velocity_min = 1.0
 scale_over_velocity_max = 2.0
 
-[node name="Minotaur" type="Area2D" groups=["reset_game_group"]]
+[node name="Minotaur" type="Area2D" unique_id=376056770 groups=["reset_game_group"]]
 script = ExtResource("1_j83iw")
 
-[node name="ShadowSprite2D" type="Sprite2D" parent="."]
+[node name="ShadowSprite2D" type="Sprite2D" parent="." unique_id=1172043109]
 modulate = Color(0, 0, 0, 0.39215687)
 z_index = -1
 position = Vector2(15.999999, 45.999996)
@@ -53,14 +53,14 @@ scale = Vector2(1, 0.75)
 skew = -0.7853982
 texture = ExtResource("2_j83iw")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=614470986]
 sprite_frames = SubResource("SpriteFrames_a6hql")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1918382651]
 position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_cqi7j")
 
-[node name="OnHitParticle" type="GPUParticles2D" parent="."]
+[node name="OnHitParticle" type="GPUParticles2D" parent="." unique_id=854627909]
 position = Vector2(0, -10)
 emitting = false
 texture = ExtResource("3_j83iw")
@@ -69,10 +69,10 @@ explosiveness = 0.81
 randomness = 0.12
 process_material = SubResource("ParticleProcessMaterial_lkbtl")
 
-[node name="DamageSound" type="AudioStreamPlayer2D" parent="."]
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=2135892764]
 stream = ExtResource("4_j83iw")
 
-[node name="DamageIndicator" parent="." instance=ExtResource("5_thp1g")]
+[node name="DamageIndicator" parent="." unique_id=602378892 instance=ExtResource("5_thp1g")]
 position = Vector2(0, -29)
 
 [connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]

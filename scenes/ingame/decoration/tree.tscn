@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://csknua8ir8qou"]
+[gd_scene format=3 uid="uid://csknua8ir8qou"]
 
 [ext_resource type="Texture2D" uid="uid://m6bwwrbxdlxc" path="res://textures/tree.png" id="1_brfkd"]
 [ext_resource type="Script" uid="uid://s4vj7o0hco2w" path="res://scenes/ingame/decoration/tree.gd" id="1_nnvrw"]
@@ -29,10 +29,10 @@ hue_variation_max = 0.99999994
 anim_speed_min = 1.02
 anim_speed_max = 4.06
 
-[node name="Tree" type="Area2D"]
+[node name="Tree" type="Area2D" unique_id=759895455]
 script = ExtResource("1_nnvrw")
 
-[node name="ShadowSprite2D" type="Sprite2D" parent="."]
+[node name="ShadowSprite2D" type="Sprite2D" parent="." unique_id=1084919956]
 modulate = Color(0, 0, 0, 0.39215687)
 z_index = -1
 position = Vector2(23.000002, 49)
@@ -41,14 +41,14 @@ scale = Vector2(1, 0.75)
 skew = -0.7853982
 texture = ExtResource("1_brfkd")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=203056134]
 texture = ExtResource("1_brfkd")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=29517605]
 position = Vector2(0.5, 2)
 shape = SubResource("RectangleShape2D_nnvrw")
 
-[node name="TreeHitParticle" type="GPUParticles2D" parent="."]
+[node name="TreeHitParticle" type="GPUParticles2D" parent="." unique_id=2062536653]
 emitting = false
 amount = 30
 lifetime = 0.5
