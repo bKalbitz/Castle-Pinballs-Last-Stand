@@ -55,6 +55,7 @@ polygon = PackedVector2Array(421, -25, 373, 1, 210, 29, 149, 66, 104, 112, 92, 1
 
 [node name="CastlePolygon" type="Polygon2D" parent="LeftBoarder" unique_id=605296802]
 texture_repeat = 2
+color = Color(1, 1, 1, 0)
 polygon = PackedVector2Array(150, 1730, 800, 2080, 800, 2160, 0, 2160, 0, 1730)
 
 [node name="Polygon2D" type="Polygon2D" parent="LeftBoarder" unique_id=442441433]
@@ -72,6 +73,7 @@ texture = ExtResource("4_hcfqd")
 [node name="RightBorder" type="StaticBody2D" parent="." unique_id=961118306]
 
 [node name="CastlePolygon2D" type="Polygon2D" parent="RightBorder" unique_id=157816368]
+color = Color(1, 1, 1, 0)
 polygon = PackedVector2Array(1770, 1730, 1120, 2080, 1120, 2160, 1920, 2160, 1920, 1730)
 
 [node name="CastleCollisionPolygon2D" type="CollisionPolygon2D" parent="RightBorder" unique_id=1724133357]

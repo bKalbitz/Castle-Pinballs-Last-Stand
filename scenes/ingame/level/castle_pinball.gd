@@ -1,5 +1,6 @@
 extends AbstractLevel
 
+var currenlHealthState = 100
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -46,3 +47,43 @@ func getEnemySpawnOffsetY() -> int:
 
 func getLevelName() -> String:
 	return "Castle Pinball"
+	
+func setPlayerHealth(currentHealth: float, maxHealth: float) -> void:
+	var relativeHealth = currentHealth/maxHealth
+	var updatedHealhState = 100
+	if relativeHealth <= 0.8:
+		updatedHealhState = 80
+	if relativeHealth <= 0.6:
+		updatedHealhState = 60
+	if relativeHealth <= 0.4:
+		updatedHealhState = 40
+	if relativeHealth <= 0.2:
+		updatedHealhState = 20
+	if relativeHealth <= 0.1:
+		updatedHealhState = 0
+		
+	if updatedHealhState == currenlHealthState:
+		return
+	
+	currenlHealthState = updatedHealhState
+	_updateDestructionIndicators()
+	
+func _updateDestructionIndicators():
+	if currenlHealthState == 100:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle.png")
+	elif currenlHealthState == 80:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_80.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_80.png")
+	elif currenlHealthState == 60:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_60.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_60.png")
+	elif currenlHealthState == 40:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_40.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_40.png")
+	elif currenlHealthState == 20:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_20.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_20.png")
+	elif currenlHealthState == 0:
+		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_0.png")
+		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_0.png")

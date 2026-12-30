@@ -68,6 +68,7 @@ func updateHealth(add: int) -> void:
 	if health > MAX_HEALTH:
 			health =  MAX_HEALTH
 	$IngameHud.setHealth(health, MAX_HEALTH)
+	level.setPlayerHealth(health, MAX_HEALTH)
 	if health <= 0:
 		gameOver.emit(level.getLevelName(), score)
 	
@@ -146,6 +147,7 @@ func newGame(_levelData: LevelData) -> void:
 	rightFliper = level.getRightFlipper()
 	enemyMoveTo = level.getEnemyMoveTo()
 	launchArea = level.getLaunchArea()
+	level.setPlayerHealth(health, MAX_HEALTH)
 	var splitSceenX = leftFliper.position.x + SPLITSCREEN_X_OFFSET_TO_FLIPPER - get_viewport_rect().size.x / 2
 	var splitScreenY = leftFliper.position.y + SPLITSCREEN_Y_OFFSET_TO_FLIPPER
 	$SplitScreen.setFocus(Vector2(splitSceenX, splitScreenY))

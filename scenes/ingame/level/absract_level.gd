@@ -36,3 +36,6 @@ func getEnemySpawnOffsetY() -> int:
 
 func getLevelName() -> String:
 	return "null"
+
+func setPlayerHealth(currentHealth: float, maxHealth: float) -> void:
+	pass
