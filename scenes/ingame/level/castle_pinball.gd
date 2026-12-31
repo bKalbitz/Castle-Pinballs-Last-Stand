@@ -87,3 +87,11 @@ func _updateDestructionIndicators():
 	elif currenlHealthState == 0:
 		$RightBorder/CastleTexture.texture = load("res://textures/right_castle_0.png")
 		$LeftBoarder/CastleTexture.texture = load("res://textures/left_castle_0.png")
+		
+	updateHouses($RightBorder/HouseNode2D.get_children())
+	updateHouses($LeftBoarder/HouseNode2D.get_children())
+	
+func updateHouses(houses: Array[Node]) -> void:
+	for house in houses:
+		if house.has_method("setDestroyed"):
+			house.setDestroyed(house.destroyByHealthMark >= currenlHealthState)

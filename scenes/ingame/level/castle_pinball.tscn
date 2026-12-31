@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://pr22vnkfqm8f" path="res://textures/grass.png" id="2_khtj2"]
 [ext_resource type="Texture2D" uid="uid://dbhf36wb4kgrw" path="res://textures/wood.png" id="3_8cx3y"]
 [ext_resource type="Texture2D" uid="uid://c7c2231olly8u" path="res://textures/left_castle.png" id="4_hcfqd"]
+[ext_resource type="PackedScene" uid="uid://dc5h6oyxqekpr" path="res://scenes/ingame/level/house.tscn" id="5_khtj2"]
 [ext_resource type="Texture2D" uid="uid://7deglq12syys" path="res://textures/right_castle.png" id="5_vs11d"]
 [ext_resource type="PackedScene" uid="uid://bctgti30o5gsh" path="res://scenes/ingame/player/flipper.tscn" id="6_wui44"]
 [ext_resource type="PackedScene" uid="uid://cu6ghu127s3aw" path="res://scenes/ingame/decoration/spride_line.tscn" id="7_grja1"]
@@ -70,6 +71,128 @@ offset_right = 801.0
 offset_bottom = 2160.0
 texture = ExtResource("4_hcfqd")
 
+[node name="HouseNode2D" type="Node2D" parent="LeftBoarder" unique_id=182244108]
+
+[node name="House1" parent="LeftBoarder/HouseNode2D" unique_id=2062043504 instance=ExtResource("5_khtj2")]
+position = Vector2(59, 1815)
+
+[node name="House2" parent="LeftBoarder/HouseNode2D" unique_id=2049148371 instance=ExtResource("5_khtj2")]
+position = Vector2(132, 1815)
+
+[node name="House3" parent="LeftBoarder/HouseNode2D" unique_id=575405295 instance=ExtResource("5_khtj2")]
+position = Vector2(60, 1884)
+
+[node name="House4" parent="LeftBoarder/HouseNode2D" unique_id=1341573629 instance=ExtResource("5_khtj2")]
+position = Vector2(130, 1884)
+
+[node name="House5" parent="LeftBoarder/HouseNode2D" unique_id=1175070572 instance=ExtResource("5_khtj2")]
+position = Vector2(214, 1883)
+
+[node name="House6" parent="LeftBoarder/HouseNode2D" unique_id=664860844 instance=ExtResource("5_khtj2")]
+position = Vector2(281, 1883)
+
+[node name="House7" parent="LeftBoarder/HouseNode2D" unique_id=724077161 instance=ExtResource("5_khtj2")]
+position = Vector2(61, 1957)
+
+[node name="House8" parent="LeftBoarder/HouseNode2D" unique_id=1197002 instance=ExtResource("5_khtj2")]
+position = Vector2(131, 1957)
+
+[node name="House9" parent="LeftBoarder/HouseNode2D" unique_id=376806979 instance=ExtResource("5_khtj2")]
+position = Vector2(215, 1956)
+
+[node name="House10" parent="LeftBoarder/HouseNode2D" unique_id=1493382588 instance=ExtResource("5_khtj2")]
+position = Vector2(282, 1956)
+
+[node name="House11" parent="LeftBoarder/HouseNode2D" unique_id=455832300 instance=ExtResource("5_khtj2")]
+position = Vector2(371, 1955)
+
+[node name="House12" parent="LeftBoarder/HouseNode2D" unique_id=1551354861 instance=ExtResource("5_khtj2")]
+position = Vector2(438, 1955)
+
+[node name="House13" parent="LeftBoarder/HouseNode2D" unique_id=876840030 instance=ExtResource("5_khtj2")]
+position = Vector2(63, 2029)
+
+[node name="House14" parent="LeftBoarder/HouseNode2D" unique_id=1849235857 instance=ExtResource("5_khtj2")]
+position = Vector2(133, 2029)
+
+[node name="House15" parent="LeftBoarder/HouseNode2D" unique_id=1208530371 instance=ExtResource("5_khtj2")]
+position = Vector2(217, 2028)
+
+[node name="House16" parent="LeftBoarder/HouseNode2D" unique_id=101671937 instance=ExtResource("5_khtj2")]
+position = Vector2(284, 2028)
+
+[node name="House17" parent="LeftBoarder/HouseNode2D" unique_id=1989624514 instance=ExtResource("5_khtj2")]
+position = Vector2(373, 2027)
+
+[node name="House18" parent="LeftBoarder/HouseNode2D" unique_id=1712014929 instance=ExtResource("5_khtj2")]
+position = Vector2(440, 2027)
+
+[node name="House19" parent="LeftBoarder/HouseNode2D" unique_id=761680804 instance=ExtResource("5_khtj2")]
+position = Vector2(509, 2028)
+
+[node name="House20" parent="LeftBoarder/HouseNode2D" unique_id=1063898402 instance=ExtResource("5_khtj2")]
+position = Vector2(576, 2028)
+
+[node name="House21" parent="LeftBoarder/HouseNode2D" unique_id=1471087708 instance=ExtResource("5_khtj2")]
+position = Vector2(65, 2102)
+
+[node name="House22" parent="LeftBoarder/HouseNode2D" unique_id=651281346 instance=ExtResource("5_khtj2")]
+position = Vector2(135, 2102)
+
+[node name="House23" parent="LeftBoarder/HouseNode2D" unique_id=1395221297 instance=ExtResource("5_khtj2")]
+position = Vector2(219, 2101)
+
+[node name="House24" parent="LeftBoarder/HouseNode2D" unique_id=1871090925 instance=ExtResource("5_khtj2")]
+position = Vector2(286, 2101)
+
+[node name="House25" parent="LeftBoarder/HouseNode2D" unique_id=1743695401 instance=ExtResource("5_khtj2")]
+position = Vector2(375, 2100)
+
+[node name="House26" parent="LeftBoarder/HouseNode2D" unique_id=1557273988 instance=ExtResource("5_khtj2")]
+position = Vector2(442, 2100)
+
+[node name="House27" parent="LeftBoarder/HouseNode2D" unique_id=1645438718 instance=ExtResource("5_khtj2")]
+position = Vector2(511, 2101)
+
+[node name="House28" parent="LeftBoarder/HouseNode2D" unique_id=1949830862 instance=ExtResource("5_khtj2")]
+position = Vector2(578, 2101)
+
+[node name="House29" parent="LeftBoarder/HouseNode2D" unique_id=1566913900 instance=ExtResource("5_khtj2")]
+position = Vector2(643, 2101)
+
+[node name="House30" parent="LeftBoarder/HouseNode2D" unique_id=1165559613 instance=ExtResource("5_khtj2")]
+position = Vector2(710, 2101)
+
+[node name="House31" parent="LeftBoarder/HouseNode2D" unique_id=1011301788 instance=ExtResource("5_khtj2")]
+position = Vector2(67, 2174)
+
+[node name="House32" parent="LeftBoarder/HouseNode2D" unique_id=90175283 instance=ExtResource("5_khtj2")]
+position = Vector2(137, 2174)
+
+[node name="House33" parent="LeftBoarder/HouseNode2D" unique_id=188342573 instance=ExtResource("5_khtj2")]
+position = Vector2(221, 2173)
+
+[node name="House34" parent="LeftBoarder/HouseNode2D" unique_id=1721654232 instance=ExtResource("5_khtj2")]
+position = Vector2(288, 2173)
+
+[node name="House35" parent="LeftBoarder/HouseNode2D" unique_id=36579733 instance=ExtResource("5_khtj2")]
+position = Vector2(377, 2172)
+
+[node name="House36" parent="LeftBoarder/HouseNode2D" unique_id=135782784 instance=ExtResource("5_khtj2")]
+position = Vector2(444, 2172)
+
+[node name="House37" parent="LeftBoarder/HouseNode2D" unique_id=822879938 instance=ExtResource("5_khtj2")]
+position = Vector2(513, 2173)
+
+[node name="House38" parent="LeftBoarder/HouseNode2D" unique_id=53873569 instance=ExtResource("5_khtj2")]
+position = Vector2(580, 2173)
+
+[node name="House39" parent="LeftBoarder/HouseNode2D" unique_id=315522732 instance=ExtResource("5_khtj2")]
+position = Vector2(645, 2173)
+
+[node name="House40" parent="LeftBoarder/HouseNode2D" unique_id=126246886 instance=ExtResource("5_khtj2")]
+position = Vector2(712, 2173)
+
 [node name="RightBorder" type="StaticBody2D" parent="." unique_id=961118306]
 
 [node name="CastlePolygon2D" type="Polygon2D" parent="RightBorder" unique_id=157816368]
@@ -102,6 +225,129 @@ offset_top = 1676.0
 offset_right = 1920.0
 offset_bottom = 2161.0
 texture = ExtResource("5_vs11d")
+
+[node name="HouseNode2D" type="Node2D" parent="RightBorder" unique_id=210098241]
+z_index = 2
+
+[node name="House1" parent="RightBorder/HouseNode2D" unique_id=203190249 instance=ExtResource("5_khtj2")]
+position = Vector2(1784, 1815)
+
+[node name="House2" parent="RightBorder/HouseNode2D" unique_id=470501544 instance=ExtResource("5_khtj2")]
+position = Vector2(1857, 1815)
+
+[node name="House3" parent="RightBorder/HouseNode2D" unique_id=238040616 instance=ExtResource("5_khtj2")]
+position = Vector2(1633, 1884)
+
+[node name="House4" parent="RightBorder/HouseNode2D" unique_id=55132706 instance=ExtResource("5_khtj2")]
+position = Vector2(1703, 1884)
+
+[node name="House5" parent="RightBorder/HouseNode2D" unique_id=616426072 instance=ExtResource("5_khtj2")]
+position = Vector2(1787, 1884)
+
+[node name="House6" parent="RightBorder/HouseNode2D" unique_id=1040463794 instance=ExtResource("5_khtj2")]
+position = Vector2(1854, 1884)
+
+[node name="House7" parent="RightBorder/HouseNode2D" unique_id=1459817287 instance=ExtResource("5_khtj2")]
+position = Vector2(1480, 1957)
+
+[node name="House8" parent="RightBorder/HouseNode2D" unique_id=1148152322 instance=ExtResource("5_khtj2")]
+position = Vector2(1550, 1957)
+
+[node name="House9" parent="RightBorder/HouseNode2D" unique_id=559730106 instance=ExtResource("5_khtj2")]
+position = Vector2(1634, 1957)
+
+[node name="House10" parent="RightBorder/HouseNode2D" unique_id=1760597766 instance=ExtResource("5_khtj2")]
+position = Vector2(1701, 1957)
+
+[node name="House11" parent="RightBorder/HouseNode2D" unique_id=936547383 instance=ExtResource("5_khtj2")]
+position = Vector2(1790, 1957)
+
+[node name="House12" parent="RightBorder/HouseNode2D" unique_id=1998192316 instance=ExtResource("5_khtj2")]
+position = Vector2(1857, 1957)
+
+[node name="House13" parent="RightBorder/HouseNode2D" unique_id=169922520 instance=ExtResource("5_khtj2")]
+position = Vector2(1346, 2029)
+
+[node name="House14" parent="RightBorder/HouseNode2D" unique_id=1335716210 instance=ExtResource("5_khtj2")]
+position = Vector2(1416, 2029)
+
+[node name="House15" parent="RightBorder/HouseNode2D" unique_id=1764184032 instance=ExtResource("5_khtj2")]
+position = Vector2(1485, 2029)
+
+[node name="House16" parent="RightBorder/HouseNode2D" unique_id=578944492 instance=ExtResource("5_khtj2")]
+position = Vector2(1552, 2029)
+
+[node name="House17" parent="RightBorder/HouseNode2D" unique_id=1708067865 instance=ExtResource("5_khtj2")]
+position = Vector2(1638, 2029)
+
+[node name="House18" parent="RightBorder/HouseNode2D" unique_id=1171518835 instance=ExtResource("5_khtj2")]
+position = Vector2(1705, 2029)
+
+[node name="House19" parent="RightBorder/HouseNode2D" unique_id=1826711808 instance=ExtResource("5_khtj2")]
+position = Vector2(1792, 2029)
+
+[node name="House20" parent="RightBorder/HouseNode2D" unique_id=169550925 instance=ExtResource("5_khtj2")]
+position = Vector2(1859, 2029)
+
+[node name="House21" parent="RightBorder/HouseNode2D" unique_id=388281386 instance=ExtResource("5_khtj2")]
+position = Vector2(1200, 2102)
+
+[node name="House22" parent="RightBorder/HouseNode2D" unique_id=42695206 instance=ExtResource("5_khtj2")]
+position = Vector2(1270, 2102)
+
+[node name="House23" parent="RightBorder/HouseNode2D" unique_id=1123323885 instance=ExtResource("5_khtj2")]
+position = Vector2(1354, 2101)
+
+[node name="House24" parent="RightBorder/HouseNode2D" unique_id=1052090838 instance=ExtResource("5_khtj2")]
+position = Vector2(1421, 2101)
+
+[node name="House25" parent="RightBorder/HouseNode2D" unique_id=902384612 instance=ExtResource("5_khtj2")]
+position = Vector2(1489, 2102)
+
+[node name="House26" parent="RightBorder/HouseNode2D" unique_id=1710056167 instance=ExtResource("5_khtj2")]
+position = Vector2(1556, 2102)
+
+[node name="House27" parent="RightBorder/HouseNode2D" unique_id=949063569 instance=ExtResource("5_khtj2")]
+position = Vector2(1642, 2102)
+
+[node name="House28" parent="RightBorder/HouseNode2D" unique_id=1652864611 instance=ExtResource("5_khtj2")]
+position = Vector2(1709, 2102)
+
+[node name="House29" parent="RightBorder/HouseNode2D" unique_id=806479927 instance=ExtResource("5_khtj2")]
+position = Vector2(1792, 2102)
+
+[node name="House30" parent="RightBorder/HouseNode2D" unique_id=1162685609 instance=ExtResource("5_khtj2")]
+position = Vector2(1859, 2102)
+
+[node name="House31" parent="RightBorder/HouseNode2D" unique_id=272463052 instance=ExtResource("5_khtj2")]
+position = Vector2(1202, 2174)
+
+[node name="House32" parent="RightBorder/HouseNode2D" unique_id=91125825 instance=ExtResource("5_khtj2")]
+position = Vector2(1272, 2174)
+
+[node name="House33" parent="RightBorder/HouseNode2D" unique_id=1854888272 instance=ExtResource("5_khtj2")]
+position = Vector2(1356, 2173)
+
+[node name="House34" parent="RightBorder/HouseNode2D" unique_id=645338120 instance=ExtResource("5_khtj2")]
+position = Vector2(1423, 2173)
+
+[node name="House35" parent="RightBorder/HouseNode2D" unique_id=225394049 instance=ExtResource("5_khtj2")]
+position = Vector2(1491, 2174)
+
+[node name="House36" parent="RightBorder/HouseNode2D" unique_id=79431383 instance=ExtResource("5_khtj2")]
+position = Vector2(1558, 2174)
+
+[node name="House37" parent="RightBorder/HouseNode2D" unique_id=407669731 instance=ExtResource("5_khtj2")]
+position = Vector2(1641, 2174)
+
+[node name="House38" parent="RightBorder/HouseNode2D" unique_id=809664290 instance=ExtResource("5_khtj2")]
+position = Vector2(1708, 2174)
+
+[node name="House39" parent="RightBorder/HouseNode2D" unique_id=1637879471 instance=ExtResource("5_khtj2")]
+position = Vector2(1791, 2174)
+
+[node name="House40" parent="RightBorder/HouseNode2D" unique_id=272570905 instance=ExtResource("5_khtj2")]
+position = Vector2(1858, 2174)
 
 [node name="LevelBottom" type="Area2D" parent="." unique_id=194819818]
 
