@@ -2,6 +2,41 @@
 
 [ext_resource type="Script" uid="uid://b7nl3k6qaeqt2" path="res://scenes/ingame/level/house.gd" id="1_gqpyg"]
 [ext_resource type="Texture2D" uid="uid://c8pfxp6a7anyf" path="res://textures/house1.png" id="1_iwinc"]
+[ext_resource type="Texture2D" uid="uid://cp8rle8xwwoa1" path="res://textures/exlposion4.png" id="3_73vov"]
+
+[sub_resource type="Curve" id="Curve_73vov"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_y4872"]
+curve = SubResource("Curve_73vov")
+
+[sub_resource type="Gradient" id="Gradient_yeqgf"]
+offsets = PackedFloat32Array(0, 0.86445016, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.025575459, 0.025575459, 0.025575459, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_nx6qp"]
+gradient = SubResource("Gradient_yeqgf")
+
+[sub_resource type="Curve" id="Curve_ithi6"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 0.9821429), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xhv24"]
+curve = SubResource("Curve_ithi6")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yeqgf"]
+particle_flag_disable_z = true
+angle_min = -14.9999895
+angle_max = 15.0000105
+gravity = Vector3(0, -100, 0)
+linear_accel_min = -4.0000024
+linear_accel_max = -2.2351742e-06
+scale_min = 0.19999999
+scale_max = 0.5
+scale_curve = SubResource("CurveTexture_xhv24")
+color_ramp = SubResource("GradientTexture1D_nx6qp")
+alpha_curve = SubResource("CurveTexture_y4872")
 
 [node name="House" type="Node2D" unique_id=2062043504]
 z_index = 1
@@ -12,3 +47,13 @@ offset_left = -35.0
 offset_top = -128.0
 offset_right = 35.0
 texture = ExtResource("1_iwinc")
+
+[node name="FireGPUParticles2D" type="GPUParticles2D" parent="." unique_id=1950081220]
+position = Vector2(0, -19)
+emitting = false
+texture = ExtResource("3_73vov")
+lifetime = 1.6
+speed_scale = 0.4
+explosiveness = 0.1
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_yeqgf")

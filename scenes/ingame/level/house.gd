@@ -1,5 +1,12 @@
 extends Node2D
 
+const TEXTURE_HOUSE_1 = preload("res://textures/house1.png")
+const TEXTURE_HOUSE_2 = preload("res://textures/house2.png")
+const TEXTURE_HOUSE_3 = preload("res://textures/house3.png")
+const TEXTURE_HOUSE_4 = preload("res://textures/house4.png")
+const TEXTURE_DESTROYED_1 = preload("res://textures/house1_destroyed.png")
+const TEXTURE_DESTROYED_2 = preload("res://textures/house2_destroyed.png")
+
 var destroyed: bool = false
 var destroyByHealthMark: int = 0
 var houseType:int = 0
@@ -11,17 +18,17 @@ func _ready() -> void:
 	houseType = randi() % 4
 	destroyByHealthMark = (randi() % 5) * 20 
 	if houseType == 0:
-		houseTexture = load("res://textures/house1.png")
-		destroyedTexture = load("res://textures/house1_destroyed.png")
+		houseTexture = TEXTURE_HOUSE_1
+		destroyedTexture = TEXTURE_DESTROYED_1
 	elif houseType == 1:
-		houseTexture = load("res://textures/house2.png")
-		destroyedTexture = load("res://textures/house1_destroyed.png")
+		houseTexture = TEXTURE_HOUSE_2
+		destroyedTexture = TEXTURE_DESTROYED_2
 	elif houseType == 2:
-		houseTexture = load("res://textures/house3.png")
-		destroyedTexture = load("res://textures/house1_destroyed.png")
+		houseTexture = TEXTURE_HOUSE_3
+		destroyedTexture = TEXTURE_DESTROYED_1
 	elif houseType == 3:
-		houseTexture = load("res://textures/house4.png")
-		destroyedTexture = load("res://textures/house1_destroyed.png")
+		houseTexture = TEXTURE_HOUSE_4
+		destroyedTexture = TEXTURE_DESTROYED_2
 	
 	$TextureRect.texture = houseTexture
 
@@ -36,5 +43,7 @@ func setDestroyed(_destroyed: bool) -> void:
 	destroyed = _destroyed
 	if destroyed:
 		$TextureRect.texture = destroyedTexture
+		$FireGPUParticles2D.emitting = true
 	else:
 		$TextureRect.texture = houseTexture
+		$FireGPUParticles2D.emitting = false
