@@ -16,7 +16,6 @@ var destroyedTexture: Texture2D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	houseType = randi() % 4
-	destroyByHealthMark = (randi() % 5) * 20 
 	if houseType == 0:
 		houseTexture = TEXTURE_HOUSE_1
 		destroyedTexture = TEXTURE_DESTROYED_1
